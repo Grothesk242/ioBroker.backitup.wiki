@@ -24,6 +24,6 @@ In den Einstellungen des Backitup-Adapters stellt man folgendes ein:
 
 ![grafik](https://user-images.githubusercontent.com/57298681/224140112-a0a99554-f9c1-4712-ae9f-4fb5a88c4ec4.png)
 
-Den Pfad in der letzten Zeile muss man noch mit der Datenträgerbezeichnug ergänzen. 
+Den Pfad zum freigegebenen Verzeichnis in der letzten Zeile muss man noch mit der Datenträgerbezeichnug ergänzen. 
 Diese kann man u. a. hier finden: 
 http://fritz.box/#usbOv
